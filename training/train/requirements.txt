@@ -6,6 +6,6 @@ pillow
 scikit-learn
 tensorboard
 onnxscript
-onnx==1.23.2
+onnx==1.24.0
 onnxruntime
 requests
